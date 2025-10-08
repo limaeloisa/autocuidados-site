@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Agendas Salvas</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    table { border-collapse: collapse; width: 100%; max-width: 600px; margin-bottom: 2em; }
+    th, td { border: 1px solid #ccc; padding: 8px; }
+    th { background-color: #eee; }
+    .concluido { text-decoration: line-through; color: gray; }
+  </style>
+</head>
+<body>
+  <h1>Agendas Salvas</h1>
+
+  {% if agendas %}
+    {% for dia, tarefas in agendas.items() %}
+      <h2>{{ dia.capitalize() }}</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Concluído</th>
+            <th>Horário</th>
+            <th>Tarefa</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for tarefa in tarefas %}
+          <tr class="{{ 'concluido' if tarefa.concluido else '' }}">
+            <td>{{ '✔️' if tarefa.concluido else '❌' }}</td>
+            <td>{{ tarefa.horario }}</td>
+            <td>{{ tarefa.atividade }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    {% endfor %}
+  {% else %}
+    <p>Nenhuma agenda salva ainda.</p>
+  {% endif %}
+  
+  <a href="{{ url_for('formulario') }}">Voltar ao formulário</a>
+</body>
+</html>

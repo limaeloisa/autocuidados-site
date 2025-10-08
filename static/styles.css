@@ -1,0 +1,475 @@
+/* ========= RESET GLOBAL ========= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* ========= FUNDO DO SITE ========= */
+body {
+    background-image: url("auto.cuidados.fundo.png"); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #3b3928;
+    min-height: 100vh;
+    position: relative;
+    
+
+}
+
+/* ========= CABEÇALHO ========= */
+header {
+    text-align: center;
+    padding: 10px 10px;
+    margin-bottom: 20px;
+    background-color: #f3d355;
+    color: #3B3928;
+}
+
+/* ========= CONTEÚDO PRINCIPAL ========= */
+main, section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f3d355; 
+    border-radius: 10px;
+    
+}
+
+/* ========= TÍTULOS ========= */
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333333;
+}
+
+/* ========= FORMULÁRIOS ========= */
+form {
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+}
+
+input, select, textarea {
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+}
+
+/* ========= LINKS ========= */
+a {
+    color: #1E3A5F;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ========= TABELAS GERAIS ========= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #FFF9D1;
+    margin-bottom: 30px;
+}
+
+footer {
+  background-color: #f3d355;  
+  color: black;                
+  text-align: center;         
+  padding: 50px 0;              
+  margin-top: 40px;           
+  font-size: 14px;           
+  width: 100%;    
+  position: absolute;  
+  bottom: 0%;    
+  font-weight: normal;       
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #F4D03F;
+}
+
+
+.login-container form fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: none;
+}
+
+.login-container label {
+  text-align: left;
+  margin-top: 10px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #999;
+  border-radius: 5px;
+}
+
+/* Botão do login */
+.login-container button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background-color: #FFF8DC;
+  color: #333333;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background-color: #ffeda3;
+  transition: 0.5s;
+}
+/* ========= TABELAS DA AGENDA SEMANAL ========= */
+main.agenda-semanal-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    background-color: transparent;
+    padding: 0;
+}
+
+main.agenda-semanal-container section {
+    display: inline-block;
+    vertical-align: top;
+    width: 280px;
+    margin: 0 15px;
+    background-color: #FFF9D1;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* ========= BOTÕES ========= */
+
+.botao-pginicial {
+    display:flex;
+    justify-content: center;
+}
+.botao-pginicial button {
+    color:#333333;
+    background-color: #FFF8DC;
+    margin-top: 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px 25px;
+    border-radius: 8px;
+}
+
+.botao-pginicial button:hover {
+    background-color: #ffeda3;
+    transition: 0.5s;
+}
+
+.botao-final {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Estilo dos botões */
+
+.botoes-final {
+    display: flex;
+    justify-content: center;
+}
+
+.botoes-final button {
+    display: inline-block;
+    margin: 30px 40px;      /* Espaço entre os botões */
+    padding: 10px 25px;  /* Proporcional */
+    background-color: #FFF8DC;
+    color: #333333;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.5s;
+    font-size: 16px;
+}
+
+.botoes-final button:hover {
+    background-color: #ffeda3;
+
+}
+
+.login-button {
+    text-decoration: none;
+    border: none;
+    color: #333333;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #FFF8DC;
+    text-align: center;
+    height: 50px;
+    width: 80px;
+}
+
+.login-button:hover {
+    background-color: #ffeda3;
+    transition: 0.5s;
+}
+
+
+/* ========= PARTE DO LOGIN ========= */
+
+.conteiner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.conteiner-login {
+    margin-bottom: 290px;
+    padding: 30px 30px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.conteiner-login label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.conteiner-login input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.paragrafo-login {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.texto-login {
+    text-align: center;
+    background-color: #F4D03F;
+    padding: 50px 70px;
+}
+
+.container-cadastro {
+    max-width: 500px; /* Largura ajustada para ser maior (Ex: 500px) */
+    margin: 40px auto 80px auto; /* Adiciona margem superior/inferior e centraliza */
+    padding: 30px;
+    background-color: var(--cor-primaria);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    /* Resetando o estilo de main/section para este container específico: */
+    width: 100%;
+}
+
+/*
+ * ========================================
+ * CORREÇÃO: ALINHAMENTO DO FORMULÁRIO DE CADASTRO
+ * ========================================
+ */
+.campo-grupo {
+    display: flex; /* Habilita o Flexbox */
+    gap: 20px;     /* Espaço entre os dois campos (Nome e Telefone) */
+    margin-bottom: 20px; /* Espaço para a linha de campos de baixo */
+}
+
+.campo-grupo > div {
+    flex: 1; /* Faz com que cada campo (label+input) ocupe a mesma largura */
+    min-width: 0; /* Garante que o flex item se ajuste corretamente em telas menores */
+}
+
+/* Ajuste nos inputs e labels para funcionarem com o novo layout */
+.container-cadastro label {
+    display: block; /* Garante que o label fique acima do input */
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: left;
+    margin-top: 0; /* Remove a margem superior que usamos antes */
+}
+
+/* Inputs (apenas um ajuste para o campo de data que é menor) */
+.container-cadastro input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 0; /* Remove a margem inferior aqui, pois a margem agora está no .campo-grupo */
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Estilo para o campo de senha (que está sozinho, mas precisa de margem) */
+.campo-senha {
+    margin-bottom: 20px;
+}
+/* Alinhamento dos inputs de data/time em um campo de 100%*/
+.campo-grupo input[type="date"],
+.campo-grupo input[type="time"] {
+    width: 100%;
+}
+
+/*
+ * ========================================
+ * BOTÕES (Estilo Base e Específicos)
+ * ========================================
+ */
+
+/* Estilo base para TODOS os botões */
+button {
+    color: var(--cor-texto-principal);
+    background-color: var(--cor-terciaria);
+    border: none;
+    border-radius: var(--raio-borda-padrao);
+    font-weight: bold;
+    cursor: pointer;
+    font-size: var(--tamanho-fonte-padrao);
+    padding: 10px 25px; /* Padding base para todos */
+    transition: background-color var(--transicao-suave);
+}
+
+button:hover {
+    background-color: var(--cor-hover);
+}
+
+/* Botão principal (Página Inicial) */
+.botao-pginicial {
+    display: flex;
+    justify-content: center;
+}
+.botao-pginicial button {
+    margin-top: 30px;
+}
+
+/* Botões do final de telas (Geral) */
+.botoes-final {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Para mobile */
+    margin-top: 30px;
+}
+.botoes-final button {
+    margin: 10px 15px;
+}
+
+/* Botão único no final de telas (como no Cadastro) */
+.botao-final {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Botão Específico de Login */
+.login-button {
+    /* Reaproveitando o estilo base, apenas ajustando o layout */
+    width: 100%;
+    height: auto; /* Remove a altura fixa */
+    padding: 10px; /* Garante o padding do botão base */
+    margin-top: 15px;
+    /* Removido todos os estilos redundantes (font-size, color, etc.) */
+}
+
+/*
+ * ========================================
+ * TABELAS E AGENDA
+ * ========================================
+ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: var(--cor-secundaria);
+}
+
+th, td {
+    border: 1px solid var(--cor-borda);
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: var(--cor-header-fundo);
+}
+
+main.agenda-semanal-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    background-color: transparent;
+    padding: 0;
+    max-width: 100%; /* Permite o uso de toda a largura */
+}
+
+main.agenda-semanal-container section {
+    display: inline-block;
+    vertical-align: top;
+    width: 280px;
+    margin: 0 15px 30px 15px; /* Adicionado margem inferior */
+    background-color: var(--cor-secundaria);
+    padding: 10px;
+    border-radius: var(--raio-borda-padrao);
+    white-space: normal;
+}
+
+/*
+ * ========================================
+ * RODAPÉ (FOOTER)
+ * ========================================
+ */
+footer {
+  background-color: var(--cor-primaria);
+  color: black;
+  text-align: center;
+  padding: 20px 0; /* Reduzido o padding para não ser tão alto */
+  margin-top: 40px;
+  font-size: 14px;
+  width: 100%;
+  /* REMOVIDO: position: absolute; bottom: 0%; para evitar bugs em páginas longas e manter o layout fluído */
+  font-weight: normal;
+}
+
+/*
+ * ========================================
+ * RESPONSIVIDADE (MEDIA QUERIES)
+ * ========================================
+ */
+@media (max-width: 768px) {
+    main, section {
+        max-width: 95%;
+        padding: 15px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .botoes-final button {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    main.agenda-semanal-container section {
+        width: 240px;
+    }
+}
+
